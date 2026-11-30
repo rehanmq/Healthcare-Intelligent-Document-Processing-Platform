@@ -73,6 +73,11 @@ flowchart TD
 
 SQLite stores records and review history. For a production-oriented Azure architecture and the boundary between implemented and planned work, see [architecture.md](docs/architecture.md).
 
+## Local Testing with a Fictional Healthcare Claim PDF
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 at 12 37 16 AM" src="https://github.com/user-attachments/assets/b3d94d85-fcca-4261-80c5-59e62abe8cf4" />
+
+
 ## API
 
 Interactive documentation: **http://127.0.0.1:8000/docs**. Select **Authorize** and enter the configured API key.
