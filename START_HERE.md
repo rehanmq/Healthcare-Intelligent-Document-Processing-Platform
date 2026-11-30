@@ -33,7 +33,7 @@ In demo mode, every document goes to review. This is intentional: the local labe
 
 This first milestone proves API integration, document schemas, validation, correction, persistence, and downstream JSON output. It does not prove scanned-document OCR.
 
-## 3. Connect Azure for real OCR
+## 3. Connect Azure / AWS / GCP 
 
 Follow [docs/azure-setup.md](docs/azure-setup.md). Start with `PROVIDER=azure_layout` and a Document Intelligence endpoint/key. Restart the server after changing `.env`.
 
