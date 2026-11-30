@@ -75,7 +75,7 @@ SQLite stores records and review history. For a production-oriented Azure archit
 
 ## Local Testing with a Fictional Healthcare Claim PDF
 
-<img width="1920" height="1080" alt="Screenshot 2026-11-30 at 12 37 16 AM" src="https://github.com/user-attachments/assets/b3d94d85-fcca-4261-80c5-59e62abe8cf4" />
+<img width="1679" height="1079" alt="image" src="https://github.com/user-attachments/assets/3f062830-4ed9-4fbe-9577-051398bf156d" />
 
 
 ## API
