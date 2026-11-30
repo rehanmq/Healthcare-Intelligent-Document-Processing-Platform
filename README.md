@@ -30,8 +30,8 @@ Detailed walkthrough: [START_HERE.md](START_HERE.md).
 
 | Mode | Document reading | Classification and extraction | Review behavior |
 |---|---|---|---|
-| `demo` — default | Embedded PDF text / UTF-8 text, locally | Header/label rules for the included sample templates | Always requires human review; confidence is `null` |
-| `azure_layout` | Real Azure `prebuilt-layout` OCR | Header/label rules applied to Azure OCR output | Always requires human review; OCR word confidence is not represented as field confidence |
+| `demo` — default | Embedded PDF text / UTF-8 text, locally | Header/label rules for the included sample templates | Always requires human review, confidence is `null` |
+| `azure_layout` | Real Azure `prebuilt-layout` OCR | Header/label rules applied to Azure OCR output | Always requires human review, OCR word confidence is not represented as field confidence |
 | `azure_custom` | Azure custom models | Trained Azure classifier followed by a class-specific extraction model | Confidence thresholds plus business validation determine routing |
 
 **Azure integration status:** SDK adapters and mocked SDK contract tests are included. No live Azure request or deployment was performed during preparation of this repository. The custom mode requires your own trained classifier and extraction models. [Connect Azure](docs/azure-setup.md).
