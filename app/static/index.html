@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Healthcare IDP · Document Review</title>
+  <link rel="stylesheet" href="/assets/style.css"><script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header><div class="brand"><span class="logo">H</span><div><strong>Healthcare IDP</strong><small>DOCUMENT OPERATIONS</small></div></div><span class="mode" id="mode">Connecting…</span></header>
+  <main>
+    <div class="intro"><p class="eyebrow">INTELLIGENT DOCUMENT PROCESSING</p><h1>From document to verified data.</h1><p>Classify, extract, validate, and review healthcare documents in one workflow.</p></div>
+    <div class="notice">Portfolio application · Use fictional sample documents only. Demo mode reads embedded text and requires human review.</div>
+    <div class="toolbar"><label>API key <input id="api-key" type="password" value="local-demo-key" autocomplete="off"></label><button id="connect" class="secondary">Refresh queue</button><a href="/docs" target="_blank" rel="noopener">API documentation ↗</a></div>
+    <div id="message" role="status" aria-live="polite"></div>
+    <section class="workspace">
+      <aside>
+        <div class="panel upload"><span class="step">01 / INTAKE</span><h2>Upload a document</h2><p>Start with a file from the included samples folder.</p><input id="file" type="file" accept=".txt,.pdf,.png,.jpg,.jpeg"><button id="upload">Process document</button><small>5 MB maximum by default · one document per upload</small></div>
+        <div class="panel"><div class="queue-heading"><h2>Document queue</h2><select id="filter" aria-label="Filter documents"><option value="">All statuses</option><option value="needs_review">Needs review</option><option value="accepted">Accepted</option><option value="rejected">Rejected</option></select></div><div id="queue"><p class="muted">No documents loaded.</p></div></div>
+      </aside>
+      <section class="panel detail"><div class="detail-top"><div><span class="step">02 / VERIFY</span><h2 id="detail-title">Select a document</h2></div><span id="record-status"></span></div>
+        <div id="empty"><div class="empty-icon">▤</div><h3>Your review workspace</h3><p>Upload a sample, then inspect extracted fields and source evidence here.</p></div>
+        <div id="record" hidden>
+          <div class="metadata" id="metadata"></div>
+          <div id="issues" class="issues"></div>
+          <label class="type-label">Document type <select id="doc-type"><option value="claim">Claim</option><option value="enrollment">Enrollment</option><option value="correspondence">Provider correspondence</option><option value="unknown">Unknown</option></select></label>
+          <div class="review-grid"><div><h3>Extracted fields</h3><p class="muted">Original machine values and confidence remain in the audit record.</p><div id="fields"></div></div><div><h3>Source text</h3><pre id="source"></pre></div></div>
+          <div class="review-footer"><label>Reviewer ID <input id="reviewer" value="demo-reviewer" maxlength="80"></label><label class="attestation"><input id="verified" type="checkbox"> I verified the document type and all required fields against the source.</label><div class="actions"><button id="accept">Accept verified data</button><button id="reject" class="secondary">Reject document</button><button id="export" class="secondary">View JSON export</button><button id="audit" class="secondary">View audit</button></div></div>
+          <pre id="output" hidden></pre>
+        </div>
+      </section>
+    </section>
+    <footer>Azure Document Intelligence adapters · Python / FastAPI · Confidence-based review</footer>
+  </main>
+</body>
+</html>

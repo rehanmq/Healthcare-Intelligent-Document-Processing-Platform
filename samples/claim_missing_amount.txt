@@ -1,0 +1,10 @@
+FICTIONAL SAMPLE - NO REAL PATIENT INFORMATION
+
+HEALTHCARE CLAIM FORM
+
+Member ID: DEMO-M4001
+Patient Name: Fictional Member G
+Provider NPI: 1234567893
+Service Date: 2025-10-20
+
+Created for software demonstration and testing only.

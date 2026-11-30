@@ -1,0 +1,72 @@
+[
+  {
+    "case_id": "claim_01",
+    "document_type": "claim",
+    "fields": {
+      "member_id": "DEMO-M1001",
+      "patient_name": "Fictional Member A",
+      "provider_npi": "1234567893",
+      "service_date": "2025-10-12",
+      "billed_amount": "250.00"
+    }
+  },
+  {
+    "case_id": "claim_02",
+    "document_type": "claim",
+    "fields": {
+      "member_id": "DEMO-M1002",
+      "patient_name": "Fictional Member B",
+      "provider_npi": "1234567893",
+      "service_date": "2025-10-14",
+      "billed_amount": "127.50"
+    }
+  },
+  {
+    "case_id": "enrollment_01",
+    "document_type": "enrollment",
+    "fields": {
+      "member_id": "DEMO-M2001",
+      "patient_name": "Fictional Member C",
+      "plan_id": "DEMO-P01",
+      "effective_date": "2025-11-01"
+    }
+  },
+  {
+    "case_id": "enrollment_02",
+    "document_type": "enrollment",
+    "fields": {
+      "member_id": "DEMO-M2002",
+      "patient_name": "Fictional Member D",
+      "plan_id": "DEMO-P02",
+      "effective_date": "2025-12-01"
+    }
+  },
+  {
+    "case_id": "correspondence_01",
+    "document_type": "correspondence",
+    "fields": {
+      "member_id": "DEMO-M3001",
+      "patient_name": "Fictional Member E",
+      "subject": "Request for additional claim documentation"
+    }
+  },
+  {
+    "case_id": "correspondence_02",
+    "document_type": "correspondence",
+    "fields": {
+      "member_id": "DEMO-M3002",
+      "patient_name": "Fictional Member F",
+      "subject": "Provider address update"
+    }
+  },
+  {
+    "case_id": "claim_missing_amount",
+    "document_type": "claim",
+    "fields": {
+      "member_id": "DEMO-M4001",
+      "patient_name": "Fictional Member G",
+      "provider_npi": "1234567893",
+      "service_date": "2025-10-20"
+    }
+  }
+]

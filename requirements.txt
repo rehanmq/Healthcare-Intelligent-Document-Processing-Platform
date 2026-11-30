@@ -1,0 +1,8 @@
+fastapi==0.141.1
+uvicorn==0.52.1
+pydantic==2.13.4
+pydantic-settings==2.15.0
+python-multipart==0.0.32
+pypdf==6.21.4
+azure-ai-documentintelligence==1.0.2
+azure-identity==1.27.0

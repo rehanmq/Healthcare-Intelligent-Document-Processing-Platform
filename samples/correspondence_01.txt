@@ -1,0 +1,10 @@
+FICTIONAL SAMPLE - NO REAL PATIENT INFORMATION
+
+PROVIDER CORRESPONDENCE
+
+Member ID: DEMO-M3001
+Patient Name: Fictional Member E
+Subject: Request for additional claim documentation
+
+Created for software demonstration and testing only.
+Please review this fictional administrative request.

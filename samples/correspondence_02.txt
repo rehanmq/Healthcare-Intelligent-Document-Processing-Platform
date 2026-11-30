@@ -1,0 +1,10 @@
+FICTIONAL SAMPLE - NO REAL PATIENT INFORMATION
+
+PROVIDER CORRESPONDENCE
+
+Member ID: DEMO-M3002
+Patient Name: Fictional Member F
+Subject: Provider address update
+
+Created for software demonstration and testing only.
+Please review this fictional administrative request.
