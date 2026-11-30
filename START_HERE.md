@@ -41,7 +41,7 @@ Upload `samples/claim_scan.png`. This file is an image, so Azure must read its p
 
 Then prepare enough varied labeled documents, train a classifier plus extraction models, set their IDs, and switch to `PROVIDER=azure_custom`. This enables the custom-model confidence path. The supplied seven evaluation PDFs are insufficient for a meaningful training/validation/test split.
 
-Azure analysis can incur charges. Configure your resource and budget deliberately; no resources are created by this code.
+Azure analysis can incur charges. Configure your resource and budget deliberately, no resources are created by this code.
 
 ## 4. Test and collect evidence
 
