@@ -119,7 +119,7 @@ python -m scripts.reconcile \
   --output reports/reconciliation.json
 ```
 
-The seven-document dataset is intentionally small and template-driven. Local metrics verify the demonstration workflow; they do not measure image OCR quality or establish healthcare production accuracy. Demo review rate is 100% because rule outputs carry no calibrated model confidence. Metrics use original extraction before human corrections. Failed documents are counted rather than excluded.
+The seven-document dataset is intentionally small and template-driven. Local metrics verify the demonstration workflow, they do not measure image OCR quality or establish healthcare production accuracy. Demo review rate is 100% because rule outputs carry no calibrated model confidence. Metrics use original extraction before human corrections. Failed documents are counted rather than excluded.
 
 Preparation checks: **38 automated tests passed**, along with a running-server HTTP smoke check. Browser rendering, live Azure, and Docker/cloud deployment remain unverified. See the [verification record](docs/verification.md).
 
@@ -148,11 +148,11 @@ docker build -t healthcare-idp .
 docker run --rm -p 127.0.0.1:8000:8000 --env-file .env healthcare-idp
 ```
 
-The container can run the application; cloud deployment has not been verified. Container-local records disappear when the container is removed. Configure durable storage before relying on persistence outside local development.
+The container can run the application, cloud deployment has not been verified. Container-local records disappear when the container is removed. Configure durable storage before relying on persistence outside local development.
 
 ## Data and security boundaries
 
-This project uses fictional data and does not establish HIPAA compliance. Do not upload real patient records. Credentials belong in your local `.env` or an appropriate secret store; `.env`, runtime records, and reports are ignored by Git. Raw OCR/SDK responses and document field values are not written by application logging. Review records contain extracted content and source text and still require protection.
+This project uses fictional data and does not establish HIPAA compliance. Do not upload real patient records. Credentials belong in your local `.env` or an appropriate secret store, `.env`, runtime records, and reports are ignored by Git. Raw OCR/SDK responses and document field values are not written by application logging. Review records contain extracted content and source text and still require protection.
 
 The default key is for a local, single-user demonstration. This repository does not implement per-user authorization, managed retention/deletion, encrypted application storage, a durable job queue, or a compliance program. See [security.md](docs/security.md).
 
